@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings — StreamSnatch</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+    <div class="topbar">
+        <div class="brand"><span class="mark"></span> StreamSnatch</div>
+        <nav class="tabs">
+            <a href="index.html">Download</a>
+            <a href="history.html">History</a>
+            <a href="settings.html" class="active">Settings</a>
+        </nav>
+    </div>
+
+    <h1 class="page-title">Local settings</h1>
+
+    <div class="settings-block">
+        <div class="label">Download folder</div>
+        <div class="value" id="downloadFolder">Loading...</div>
+    </div>
+
+    <div class="settings-block">
+        <div class="label">Backend</div>
+        <div class="value">http://127.0.0.1:8000</div>
+    </div>
+
+    <div class="settings-block">
+        <div class="label">About</div>
+        <div class="value" style="font-family: inherit; line-height: 1.6;">
+            StreamSnatch is a local-only prototype. There is no cloud storage,
+            no user account, and no deployment step — the FastAPI backend, SQLite database, and
+            downloaded files all live on this machine. Everything is reachable only from
+            <code>127.0.0.1</code>.
+        </div>
+    </div>
+
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/settings.js"></script>
+</body>
+</html>

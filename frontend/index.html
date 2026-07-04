@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StreamSnatch</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+    <div class="topbar">
+        <div class="brand"><span class="mark"></span> StreamSnatch</div>
+        <nav class="tabs">
+            <a href="index.html" class="active">Download</a>
+            <a href="history.html">History</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </div>
+
+    <div class="stats-strip" id="statsStrip">
+        <div class="stat-box"><div class="num" id="statTotal">-</div><div class="label">Total</div></div>
+        <div class="stat-box"><div class="num" id="statQueue">-</div><div class="label">Active</div></div>
+        <div class="stat-box"><div class="num" id="statDone">-</div><div class="label">Completed</div></div>
+    </div>
+
+    <h1 class="page-title">Paste a link</h1>
+
+    <div class="input-row">
+        <input type="text" id="url" placeholder="https://... a video, clip, or audio URL">
+        <button id="detect">Detect</button>
+    </div>
+    <p class="hint">Works with any site yt-dlp supports. Only download media you have the right to download.</p>
+
+    <div id="result"></div>
+
+    <div class="disclaimer">
+        This is a local prototype: everything runs on your machine, files are saved to your own
+        <code>downloads/</code> folder, and no data leaves your computer. Respect the terms of
+        service of any site you paste a link from — only download content you own, that's licensed
+        to you, or that's explicitly offered for download.
+    </div>
+
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

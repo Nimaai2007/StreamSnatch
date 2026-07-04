@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>History — StreamSnatch</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="shell">
+
+    <div class="topbar">
+        <div class="brand"><span class="mark"></span> StreamSnatch</div>
+        <nav class="tabs">
+            <a href="index.html">Download</a>
+            <a href="history.html" class="active">History</a>
+            <a href="settings.html">Settings</a>
+        </nav>
+    </div>
+
+    <h1 class="page-title">Download history</h1>
+
+    <div class="input-row" style="margin-bottom: 22px;">
+        <input type="search" id="searchBox" placeholder="Search by title...">
+    </div>
+
+    <div class="history-list" id="historyList">
+        <div class="card empty">Loading history...</div>
+    </div>
+
+</div>
+
+<script src="js/api.js"></script>
+<script src="js/history.js"></script>
+</body>
+</html>
